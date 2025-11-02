@@ -1,0 +1,17 @@
+body {
+    background-color: #222;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+input, button {
+    font-size: 20px;
+    margin: 5px;
+    padding: 5px;
+}
+
+button {
+    cursor: pointer;
+}
